@@ -1,0 +1,15 @@
+site_name:
+site_type:
+usr_name:
+usr_phone:
+department:
+comment:
+channel_source:
+channel_medium:
+channel_campaign:
+channel_term:
+channel_gclid:
+channel_yclid:
+channel_fbclid:
+channel_ga_id:
+channel_ym_id:
